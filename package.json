@@ -10,6 +10,6 @@
   "dependencies": {
     "@ethereumjs/block": "^4.0.0",
     "rlp": "^3.0.0",
-    "web3": "^1.8.0"
+    "web3": "^4.16.0"
   }
 }
